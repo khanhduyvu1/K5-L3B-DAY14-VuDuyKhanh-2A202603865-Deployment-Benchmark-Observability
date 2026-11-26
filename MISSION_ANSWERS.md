@@ -198,8 +198,8 @@ Server: nginx
 
 ### Exercise 3.1 / 3.2: Deploy
 
-- **Nền tảng chính:** _(điền: Railway hoặc Render)_
-- **URL public:** _(điền URL sau khi deploy, ví dụ `https://<tên-service>.up.railway.app`)_
+- **Nền tảng chính:** Render (Blueprint `06-lab-complete/render.yaml`)
+- **URL public:** https://day14-agent-kaw8.onrender.com
 - **Kết quả 4 lệnh tự kiểm ở CP6:** xem [DEPLOYMENT.md](DEPLOYMENT.md), ảnh `screenshots/test.png`.
 - Ảnh: [dashboard](screenshots/dashboard.png) · [running](screenshots/running.png) · [test](screenshots/test.png)
 
@@ -495,5 +495,3 @@ Xem [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) (số liệu khớp với `report
 | 2 | Part 6 code | Viết các TODO trong `06-lab-complete/` | Code như mô tả ở mục Part 6 | `check_production_ready.py` bản đầy đủ → **PASS 12/12** |
 | 3 | Part 1–5 | Chạy ví dụ, viết câu trả lời | Output thật + giải thích | Đối chiếu với log/response thật dán ở trên |
 | 4 | Part 7 | Load test, eval, sửa `KNOWLEDGE_BASE`, job CI, stack Prometheus/Grafana/Jaeger, thí nghiệm alert, chụp ảnh | Xem `BENCHMARK_REPORT.md`; sửa bug `PYTHONUSERBASE` trong `benchmark-observability/production/Dockerfile` để container chạy được; benchmark scaling dùng `run --no-deps` để giữ đúng số instance | Eval cuối 23/23 PASS; số trong `BENCHMARK_REPORT.md` khớp file JSON/CSV |
-
-<!-- TODO (sinh viên): đọc lại từng phần, tự giải thích được mọi đoạn code trong 06-lab-complete/app/ và mọi con số trong BENCHMARK_REPORT.md (Lab Coach có thể hỏi), bổ sung vào bảng trên những gì bạn tự kiểm tra thêm. -->

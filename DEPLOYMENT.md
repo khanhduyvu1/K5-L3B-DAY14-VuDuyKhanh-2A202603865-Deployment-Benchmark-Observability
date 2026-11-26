@@ -4,18 +4,18 @@
 
 ## Public URL
 
-`<ĐIỀN-URL>` <!-- TODO: vd https://day14-agent-production.up.railway.app -->
+https://day14-agent-kaw8.onrender.com
 
 ## Platform
 
-`<Railway | Render>` <!-- TODO -->
+Render (Blueprint `06-lab-complete/render.yaml`: web service `day14-agent` chạy Docker, gói Free, region Singapore + Key Value `day14-agent-redis`)
 
 ## Test Commands
 
 Đặt biến (không dán key vào file này):
 
 ```bash
-export BASE="<ĐIỀN-URL>"
+export BASE="https://day14-agent-kaw8.onrender.com"
 export AGENT_API_KEY="<key đã đặt trên platform>"
 ```
 
@@ -31,7 +31,10 @@ curl -sS -o /dev/null -w '%{http_code}\n' -X POST "$BASE/ask" -H 'Content-Type: 
 Kết quả:
 
 ```text
-<TODO: dán output 4 dòng: 200 / 200 / 401 / 200>
+200
+200
+401
+200
 ```
 
 ### Health check
